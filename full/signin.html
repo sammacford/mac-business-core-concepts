@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign In — Mac Business Core</title>
+<meta name="description" content="Sign in to your Mac Business Core account to run your day: answer calls, book jobs, dispatch your crew and get paid.">
+<style>
+:root{--paper:#FAF6EF;--ink:#1A2E22;--green:#0F4C3A;--orange:#E86A1C;--gold:#F2C14E;--muted:#7A7263;--sub:#3E4A41;--line:#E7DFCE;--dark:#14261C;--card:#FFFDF8}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.wide{max-width:1020px}
+h1{font-size:38px;line-height:1.08;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-size:28px;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+h3{font-size:19px;margin:0 0 8px}
+p{margin:0 0 14px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.lede{font-size:17px;color:var(--sub)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;text-decoration:none;text-align:center;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:#cf5c14}
+.btn.green{background:var(--green)}
+.btn.small{padding:10px 18px;font-size:15px}
+.micro{font-size:13px;color:var(--muted)}
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.97);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 20px;max-width:1020px;margin:0 auto}
+.logo{font-weight:900;font-size:19px;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--orange)}
+nav.main{display:flex;flex-wrap:wrap;gap:4px 16px;font-weight:600;font-size:14px}
+nav.main a{text-decoration:none;padding:6px 2px}
+nav.main a[aria-current="page"]{color:var(--orange)}
+.topcta{display:flex;gap:8px;align-items:center}
+section{padding:48px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p{color:var(--sub)}
+.demo-note{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+form.stack{display:grid;gap:12px}
+label{font-weight:700;font-size:14px}
+input{width:100%;padding:13px;border:1px solid #CFC4A8;border-radius:12px;font:inherit;background:#fff}
+.error{color:#9B2C0C;font-weight:700;font-size:14px}
+footer{background:var(--dark);color:#C9D6CB;padding:40px 0}
+footer a{color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0}
+@media(min-width:760px){h1{font-size:52px}}
+</style>
+</head>
+<body>
+<header><div class="topbar"><a class="logo" href="index.html">Mac Business <span>Core</span></a><nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="pricing.html">Pricing</a><a href="how-it-works.html">How It Works</a><a href="features.html">Features</a><a href="faq.html">FAQ</a></nav><div class="topcta"><a href="signin.html" aria-current="page">Sign In</a><a class="btn small" href="start.html">Start Free</a></div></div></header>
+<main>
+<section><div class="wrap"><p class="eyebrow">Welcome back</p><h1>Sign in to Mac Business Core.</h1><p class="lede">Your day is waiting — the calls, the board, the jobs and the payments.</p><div class="card"><h2 style="font-size:22px">Sign in</h2><p class="demo-note">Demo form — this concept site doesn't sign anyone in or check any account. In the finished product, this is where your team signs in.</p><form class="stack" id="signinform"><div><label for="email">Work email</label><input id="email" type="email" autocomplete="email" required></div><div><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required></div><p class="error" id="signerr" role="alert"></p><button class="btn green" type="submit">Sign in</button></form><p id="signdone" style="margin-top:12px;font-weight:700" aria-live="polite"></p><p><button type="button" id="forgot" style="background:none;border:0;color:var(--green);font-weight:700;cursor:pointer;font:inherit;text-decoration:underline;padding:0">Forgot your password?</button></p><p id="forgotdone" class="micro" aria-live="polite"></p><p class="micro">New to Mac Business Core? <a href="start.html">Start free</a> — free trial, no credit card, no demo, no sales call.</p></div></div></section>
+</main>
+<footer><div class="wrap"><p><strong style="color:#fff">Mac Business Core</strong></p><nav aria-label="Footer"><a href="index.html">Home</a><a href="pricing.html">Pricing</a><a href="how-it-works.html">How It Works</a><a href="features.html">Features</a><a href="faq.html">FAQ</a><a href="start.html">Start Free</a><a href="signin.html">Sign In</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav><p class="micro" style="color:#C9D6CB">© 2026 Mac Business Core. Field-service software for home-service companies.</p></div></footer>
+<script>
+var f=document.getElementById('signinform');
+f.addEventListener('submit',function(e){e.preventDefault();var err=document.getElementById('signerr'),done=document.getElementById('signdone');done.textContent='';var email=document.getElementById('email').value,pw=document.getElementById('pw').value;if(!email||email.indexOf('@')<1){err.textContent='Please enter your work email address.';document.getElementById('email').focus();return;}if(!pw){err.textContent='Please enter your password.';document.getElementById('pw').focus();return;}err.textContent='';done.textContent='Demo sign-in: no account was checked and nothing was sent. (This is a concept page.)';});
+document.getElementById('forgot').addEventListener('click',function(){var email=document.getElementById('email').value;document.getElementById('forgotdone').textContent=email?'Demo: a password-reset link would be emailed to '+email+'. (Nothing was sent.)':'Enter your work email above first, then ask for a reset link — demo only, nothing is sent.';});
+</script>
+</body>
+</html>
