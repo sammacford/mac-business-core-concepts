@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac Business Core — Field-service software for home-service companies</title>
+<meta name="description" content="Mac Business Core runs the whole job for plumbers, HVAC, cleaners, lawn care, and repair shops: booking, dispatch, invoicing, and payment. No per-seat charges. No annual contract.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:clip;background:#FAF6EF;color:#1A2E22;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:#0F4C3A}
+img{max-width:100%;display:block}
+.wrap{max-width:680px;margin:0 auto;padding:0 18px}
+.rise{animation:rise .55s ease both}
+.rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}}
+header.site{position:sticky;top:0;z-index:20;background:#FAF6EF;border-bottom:1px solid #E7DFCE}
+.hd-in{max-width:680px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;gap:10px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:#14261C;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo small{display:block;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#7A7263;font-weight:700}
+.cta-top{margin-left:auto;background:#E86A1C;color:#fff;font-weight:700;text-decoration:none;padding:9px 15px;border-radius:999px;font-size:14px;white-space:nowrap}
+.hero{padding:38px 0 8px}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#0F4C3A;font-weight:800}
+h1{font-size:38px;line-height:1.06;letter-spacing:-.02em;margin:12px 0 14px;font-weight:800}
+h1 em{color:#E86A1C;font-style:normal}
+.lede{font-size:17px;color:#3E4A41;max-width:34em}
+.wedge{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.wedge span{background:#14261C;color:#F2C14E;font-weight:700;font-size:13px;padding:8px 13px;border-radius:999px}
+.btn{display:inline-block;background:#E86A1C;color:#fff;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:16px;margin-top:20px}
+.btn.ghost{background:transparent;color:#14261C;border:2px solid #14261C;margin-left:10px}
+.fine{font-size:13px;color:#7A7263;margin-top:12px}
+.heroimg{margin:26px 0 0;border-radius:18px;overflow:hidden}
+.heroimg img{width:100%;height:340px;object-fit:cover;object-position:center 30%}
+.cap{font-size:13px;color:#7A7263;margin-top:10px}
+section{padding:36px 0 6px}
+h2{font-size:27px;letter-spacing:-.015em;line-height:1.15;margin-bottom:10px;font-weight:800}
+.sub{color:#3E4A41;max-width:34em;margin-bottom:18px}
+</style>
+<style>
+.job{background:#fff;border:1px solid #E7DFCE;border-radius:18px;padding:20px}
+.job .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0F4C3A;background:#E3EFE8;border-radius:999px;padding:5px 10px;margin-bottom:12px}
+.step{display:flex;gap:12px;padding:11px 0;border-top:1px solid #EFE9DB;opacity:.35;transition:opacity .4s}
+.step.on{opacity:1}
+.step .n{flex:0 0 26px;height:26px;border-radius:50%;background:#0F4C3A;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.step b{display:block;font-size:15px}
+.step p{font-size:14px;color:#3E4A41}
+.step time{font-size:12px;color:#7A7263;font-weight:700}
+.run{width:100%;background:#14261C;color:#F2C14E;border:0;border-radius:999px;padding:13px;font-size:15px;font-weight:800;margin-top:14px;cursor:pointer}
+.trades{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.trade{background:#fff;border:1px solid #E7DFCE;border-radius:14px;padding:16px;font-weight:800;font-size:15px}
+.trade small{display:block;font-weight:400;color:#3E4A41;font-size:13px;margin-top:4px}
+.trades .wide{grid-column:1/-1;padding:0;overflow:hidden}
+.trades .wide img{width:100%;height:200px;object-fit:cover}
+.trades .wide div{padding:14px 16px}
+.feats{display:grid;grid-template-columns:1fr;gap:12px}
+.feat{background:#fff;border:1px solid #E7DFCE;border-radius:14px;padding:16px}
+.feat b{display:block;font-size:15px;margin-bottom:4px}
+.feat p{font-size:14px;color:#3E4A41}
+.band{background:#14261C;color:#F7F3E8;border-radius:18px;padding:26px 22px}
+.band h2{color:#fff}
+.band p{color:#C9D4C9}
+.band .wedge span{background:#F2C14E;color:#14261C}
+.steps3{display:grid;gap:12px}
+.s3{background:#fff;border:1px solid #E7DFCE;border-radius:14px;padding:18px}
+.s3 .k{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E86A1C}
+.s3 b{display:block;font-size:17px;margin:6px 0 4px}
+.s3 p{font-size:14px;color:#3E4A41}
+form.trial{display:flex;gap:8px;margin-top:14px}
+form.trial input{flex:1;min-width:0;border:1px solid #C9C0AC;border-radius:999px;padding:13px 16px;font-size:15px;background:#fff}
+form.trial button{background:#E86A1C;color:#fff;border:0;border-radius:999px;padding:13px 20px;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap}
+.done{display:none;background:#E3EFE8;border-radius:14px;padding:16px;margin-top:14px;font-size:15px}
+.done b{display:block}
+details{background:#fff;border:1px solid #E7DFCE;border-radius:14px;padding:16px;margin-bottom:10px}
+details summary{font-weight:800;font-size:15px;cursor:pointer}
+details p{font-size:14px;color:#3E4A41;margin-top:8px}
+footer.site{border-top:1px solid #E7DFCE;padding:24px 0 44px;font-size:13px;color:#7A7263;margin-top:40px}
+footer.site b{color:#3E4A41}
+footer.site nav{margin:10px 0}
+footer.site nav a{margin-right:14px;color:#3E4A41;font-weight:700;text-decoration:none}
+@media(min-width:640px){.feats{grid-template-columns:1fr 1fr}h1{font-size:48px}.heroimg img{height:420px}}
+</style>
+</head>
+<body>
+<header class="site"><div class="hd-in">
+<a class="logo" href="#top" aria-label="Mac Business Core home"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#14261C"/><path d="M17.5 4 9 18h5.5L13 28l8.5-14H16l1.5-10z" fill="#F2C14E"/></svg><span>Mac Business Core<small>Field-service software</small></span></a>
+<a class="cta-top" href="#start">Start free</a>
+</div></header>
+<main id="top"><div class="wrap">
+<section class="hero">
+<p class="eyebrow rise">Field-service software for home-service companies</p>
+<h1 class="rise d1">Every call answered. Every job booked. <em>Every dollar collected.</em></h1>
+<p class="lede rise d2">Mac Business Core runs the whole job for plumbers, HVAC, cleaners, lawn care, and repair shops — booking, dispatch, invoicing, and payment in one place, on the phone in your pocket.</p>
+<div class="wedge rise d3"><span>No per-seat charges</span><span>No annual contract</span></div>
+<a class="btn rise d3" href="#start">Start free — no card required</a><a class="btn ghost rise d3" href="#job">Watch a job run</a>
+<p class="fine">Free trial. No credit card. No demo gate. No sales call. Cancel anytime.</p>
+<figure class="heroimg rise"><img src="https://images.pexels.com/photos/6471913/pexels-photo-6471913.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A technician checking an air conditioner with gauges" loading="eager"><figcaption class="cap">A real day on the tools — the kind of job Mac Business Core runs from first call to paid invoice.</figcaption></figure>
+</section>
+<section id="job">
+<h2>See one job run</h2>
+<p class="sub">From a missed call at breakfast to money in the bank before lunch. This is a sample job — the product working, start to finish.</p>
+<div class="job">
+<span class="tag">Sample job · Tuesday morning</span>
+<div class="step on" id="s1"><span class="n">1</span><div><time>7:42 AM</time><b>Missed call — answered anyway</b><p>A homeowner calls while your crew is on a roof. Mac Business Core answers, takes the details, and books the job.</p></div></div>
+<div class="step" id="s2"><span class="n">2</span><div><time>8:05 AM</time><b>Dispatched in one tap</b><p>The job lands on the GPS dispatch board. The nearest tech gets it, with the fastest route already planned.</p></div></div>
+<div class="step" id="s3"><span class="n">3</span><div><time>9:30 AM</time><b>Customer gets the on-my-way text</b><p>The homeowner sees who's coming and when. No "when will they be here?" calls to the office.</p></div></div>
+<div class="step" id="s4"><span class="n">4</span><div><time>11:15 AM</time><b>Job done — invoice on the spot</b><p>The tech shows good, better, best from the flat-rate price book. The customer picks, the invoice is ready.</p></div></div>
+<div class="step" id="s5"><span class="n">5</span><div><time>11:18 AM</time><b>Paid before the truck leaves</b><p>Card or financing, right there on site. The money is collected — no chasing, no paperwork at night.</p></div></div>
+<button class="run" id="runBtn" type="button">Run the job</button>
+</div>
+</section>
+<section>
+<h2>Built for the trades that keep homes running</h2>
+<div class="trades">
+<div class="trade">Plumbing<small>Leaks, installs, and emergency calls.</small></div>
+<div class="trade">HVAC<small>Repairs, installs, and maintenance plans.</small></div>
+<div class="trade">Cleaning<small>Recurring cleans and one-time deep cleans.</small></div>
+<div class="trade">Lawn care<small>Weekly routes and seasonal work.</small></div>
+<div class="trade">Repair shops<small>Appliances and home repairs.</small></div>
+<div class="trade">And more<small>Any crew that works at a customer's home.</small></div>
+<div class="wide"><img src="https://images.pexels.com/photos/6195277/pexels-photo-6195277.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Two cleaners in red overalls vacuuming and mopping a living room" loading="lazy"><div><b>Crews of every size.</b> One price for the whole company — add every tech, no per-seat charges.</div></div>
+</div>
+</section>
+<section>
+<h2>Everything the job needs, in one place</h2>
+<p class="sub">Twelve tools that work together — so nothing falls between the call and the cash.</p>
+<div class="feats">
+<div class="feat"><b>AI call answering</b><p>Every call answered and booked around the clock — nights, weekends, while you're on a job.</p></div>
+<div class="feat"><b>Good-better-best price book</b><p>Flat-rate pricing your techs can show with confidence. No more guessing on the driveway.</p></div>
+<div class="feat"><b>GPS dispatch board</b><p>Every tech, every job, on one map — with route optimization that cuts the driving.</p></div>
+<div class="feat"><b>On-my-way texts</b><p>Customers get a text when the tech is on the way, with arrival time and who's coming.</p></div>
+<div class="feat"><b>Online booking &amp; customer portal</b><p>Customers book themselves and check their jobs, invoices, and history online.</p></div>
+<div class="feat"><b>Invoicing &amp; on-site payment</b><p>Invoice the moment the job is done and take payment on site — card, tap, or link.</p></div>
+<div class="feat"><b>Customer financing</b><p>Big jobs get done now, not someday — offer financing on the spot.</p></div>
+<div class="feat"><b>Service agreements</b><p>Maintenance plans that keep customers coming back and fill the slow season.</p></div>
+<div class="feat"><b>Review management</b><p>Ask for the review right after the job, while the customer is still happy.</p></div>
+<div class="feat"><b>Job costing</b><p>Know what every job really made — parts, labor, and time, job by job.</p></div>
+<div class="feat"><b>Marketing &amp; remarketing</b><p>Win back quiet customers and fill empty slots with reminders and offers.</p></div>
+<div class="feat"><b>QuickBooks sync</b><p>Jobs, invoices, and payments flow into QuickBooks — no double entry.</p></div>
+</div>
+</section>
+<section>
+<div class="band">
+<h2>One price for the whole company.</h2>
+<p>No per-seat charges — add every tech, every office hand, every helper for the same price. No annual contract lock-in — stay because it works, not because a contract says so. Leave whenever you want; your data comes with you.</p>
+<div class="wedge"><span>No per-seat charges</span><span>No annual contract</span></div>
+<a class="btn" href="#start">Start free — no card required</a>
+</div>
+</section>
+<section>
+<h2>Up and running in three steps</h2>
+<div class="steps3">
+<div class="s3"><span class="k">Step 1</span><b>Turn it on</b><p>Add your price book, connect QuickBooks, and put your crew on the board. No setup call needed.</p></div>
+<div class="s3"><span class="k">Step 2</span><b>Let it answer</b><p>The AI picks up every call and books jobs while your crew is out working — day and night.</p></div>
+<div class="s3"><span class="k">Step 3</span><b>Get paid</b><p>Invoice on site, take payment before the truck leaves, and watch the books balance themselves.</p></div>
+</div>
+</section>
+<section id="start">
+<h2>Start free</h2>
+<p class="sub">Try the whole product on real jobs. No credit card, no demo gate, no sales call.</p>
+<form class="trial" id="trialForm"><input type="email" id="trialEmail" placeholder="Work email" required aria-label="Work email"><button type="submit">Start free</button></form>
+<div class="done" id="trialDone"><b>Demo — you're in.</b>In the live product, this is where your free trial starts. No card was charged and nothing was sent.</div>
+<p class="fine">Cancel anytime. Your data stays yours.</p>
+</section>
+<section>
+<h2>Questions owners ask</h2>
+<details><summary>Do I need a credit card to start?</summary><p>No. The free trial starts with an email address. No card, no demo, no sales call.</p></details>
+<details><summary>What if I have twelve techs?</summary><p>Same price. There are no per-seat charges — your whole company uses Mac Business Core for one price.</p></details>
+<details><summary>Am I locked in for a year?</summary><p>No. There is no annual contract. Stay because it works; leave whenever you want, and your data comes with you.</p></details>
+<details><summary>Does it work with QuickBooks?</summary><p>Yes. Jobs, invoices, and payments sync with QuickBooks, so nothing is entered twice.</p></details>
+<details><summary>Does it work on my phone?</summary><p>Yes. It is built phone-first — booking, dispatch, and payment all work from the phone in your pocket.</p></details>
+</section>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><b>Mac Business Core</b> — field-service software for home-service companies.</p>
+<nav><a href="#top">Home</a><a href="#job">See a job run</a><a href="#start">Start free</a></nav>
+<p>© 2026 Mac Business Core</p>
+</div></footer>
+<script>
+(function(){
+var btn=document.getElementById('runBtn'),steps=[1,2,3,4,5].map(function(i){return document.getElementById('s'+i)}),t=null;
+function reset(){steps.forEach(function(s,i){s.classList.toggle('on',i===0)})}
+btn.addEventListener('click',function(){
+if(t){clearInterval(t);t=null}
+reset();var i=1;
+btn.textContent='Running…';
+t=setInterval(function(){
+if(i>=steps.length){clearInterval(t);t=null;btn.textContent='Run it again';return}
+steps[i].classList.add('on');i++;
+},650);
+});
+var f=document.getElementById('trialForm');
+f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('trialDone').style.display='block';f.style.display='none';document.getElementById('trialDone').scrollIntoView({behavior:'smooth',block:'center'})});
+})();
+</script>
+</body>
+</html>
