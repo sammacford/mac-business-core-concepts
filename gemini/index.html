@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac Business Core — Field-service software for home-service companies</title>
+<meta name="description" content="Mac Business Core runs the whole day for plumbers, HVAC, cleaners, lawn care and repair shops: AI call answering, dispatch, price book, invoicing and payments. No per-seat charges. No annual contract.">
+<style>
+:root{--green:#0b3d2e;--green2:#0e4d3a;--cream:#f8f4ec;--paper:#fffdf7;--amber:#f2a33c;--amber-d:#c47f17;--lime:#c9f24b;--ink:#16211c;--mut:#5c6b62;--line:#e4ddcc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+h1,h2{line-height:1.12;letter-spacing:-.01em}
+.top{position:sticky;top:0;z-index:20;background:var(--green);color:#fff}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;max-width:1060px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:11px;background:var(--amber);color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px}
+.brand b{display:block;font-size:17px;line-height:1.15}
+.brand i{display:block;font-style:normal;font-size:11.5px;color:#bcd8c9;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--amber);color:#231500;font-weight:800;text-decoration:none;border:0;border-radius:12px;padding:13px 22px;font-size:16px;cursor:pointer;text-align:center}
+.btn:hover{background:#ffb84d}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #fff}
+.wedge{background:var(--amber);color:#231500;font-weight:700;text-align:center;padding:10px 14px;font-size:15px}
+.hero{background:var(--green);color:#fff;padding:44px 0 34px}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#9fd0b8;font-weight:700}
+.hero h1{font-size:clamp(34px,8.4vw,58px);margin:14px 0 16px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.lede{font-size:18px;color:#dcebe2;max-width:640px}
+.trial{display:flex;gap:10px;margin:22px 0 10px;max-width:560px}
+.trial input{flex:1;min-width:0;border:2px solid #fff;border-radius:12px;padding:13px 14px;font-size:16px;background:#fff;color:var(--ink)}
+.fine{font-size:13px;color:#a9c6b6}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.people figure{border-radius:16px;overflow:hidden;background:#123f31}
+.people img{width:100%;height:210px;object-fit:cover}
+.people figcaption{padding:9px 12px;font-size:13px;color:#cfe4d6}
+section{padding:46px 0}
+h2{font-size:clamp(26px,6vw,38px);margin-bottom:10px}
+.sub{color:var(--mut);font-size:17px;max-width:640px;margin-bottom:22px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.tab{flex:1;min-width:170px;border:2px solid var(--line);background:var(--paper);border-radius:12px;padding:12px 14px;font-size:15px;font-weight:700;cursor:pointer;text-align:left;color:var(--ink)}
+.tab.on{border-color:var(--green);background:var(--green);color:#fff}
+.panel{display:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:14px}
+.panel.on{display:block}
+.panel h3{font-size:19px;margin-bottom:12px}
+.call{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:#fff}
+.call small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.call p{font-size:15.5px}
+.call.me{background:#eef6ee}
+.call.ai{background:#fff7e8}
+.outcome{background:var(--green);color:#fff;border-radius:12px;padding:12px 14px;font-weight:700;font-size:15px}
+.board{width:100%;border-collapse:collapse;font-size:14.5px}
+.board th{text-align:left;color:var(--mut);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border-bottom:2px solid var(--line)}
+.board td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.pill{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:700}
+.pill.go{background:#dcf5c8;color:#2c4a12}.pill.on{background:#ffe9b8;color:#6b4a00}.pill.next{background:#e7e2d2;color:#4c4636}
+.opts{display:grid;gap:10px}
+.opt{border:2px solid var(--line);border-radius:12px;padding:14px;background:#fff}
+.opt.best{border-color:var(--amber);background:#fffaf0}
+.opt b{font-size:16px}.opt .price{float:right;font-size:20px;font-weight:900}
+.opt p{font-size:14.5px;color:var(--mut);margin-top:4px}
+.opt .tag{display:inline-block;background:var(--amber);color:#231500;font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;margin-left:8px}
+.feats{display:grid;gap:12px}
+.feat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.feat h3{font-size:17.5px;margin-bottom:5px}
+.feat p{font-size:15px;color:var(--mut)}
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.step b{display:block;font-size:17.5px;margin-bottom:4px}
+.step b::before{counter-increment:s;content:counter(s);display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;align-items:center;justify-content:center;font-size:15px;margin-right:8px}
+.step p{font-size:15px;color:var(--mut)}
+.wedge2{background:var(--green);color:#fff;text-align:center}
+.wedge2 h2{color:#fff}
+.wedge2 p{color:#dcebe2;max-width:640px;margin:0 auto 8px;font-size:17px}
+.wedge2 .big{font-size:clamp(22px,5vw,30px);font-weight:900;color:var(--amber);margin:14px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:15px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:800;font-size:16.5px;cursor:pointer}
+details p{margin-top:8px;font-size:15px;color:var(--mut)}
+.cta{background:var(--amber);text-align:center}
+.cta h2{margin-bottom:8px}
+.cta p{font-size:17px;margin-bottom:18px}
+footer{background:var(--green);color:#bcd8c9;padding:28px 0;font-size:13.5px}
+footer a{color:#fff}
+.ok{color:#1d7a3a;font-weight:800}
+@media(min-width:640px){.feats{grid-template-columns:1fr 1fr}.opts{grid-template-columns:1fr 1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.feats{grid-template-columns:1fr 1fr 1fr}.people img{height:260px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+<a class="brand" href="#top"><span class="mark">M</span><span><b>Mac Business Core</b><i>Field-service software</i></span></a>
+<a class="btn" href="#start">Start free</a>
+</div></header>
+<div class="wedge">No per-seat charges &nbsp;·&nbsp; No annual contract &nbsp;·&nbsp; <b>Ever.</b></div>
+
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">For plumbers · HVAC · cleaners · lawn care · repair shops</p>
+<h1>Every call answered.<br>Every job booked.<br><em>Every invoice paid.</em></h1>
+<p class="lede">Mac Business Core runs the whole day for a home-service company — from the first ring of the phone to the money landing in the bank. One place. Your whole crew. No per-seat charges, no annual contract.</p>
+<form class="trial" id="trialForm">
+<input type="email" id="trialEmail" placeholder="Work email" aria-label="Work email" required>
+<button class="btn" type="submit">Start free</button>
+</form>
+<p class="fine" id="trialNote">Free trial · No credit card · No demo · No sales call</p>
+<div class="people">
+<figure><img src="https://images.pexels.com/photos/35290675/pexels-photo-35290675.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" alt="A technician adjusting a water pump indoors" loading="lazy"><figcaption>A technician at work</figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/8486928/pexels-photo-8486928.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" alt="A tradeswoman in a hard hat holding a pipe wrench" loading="lazy"><figcaption>A tradeswoman on the job</figcaption></figure>
+</div>
+<p class="fine">Photos: stock images of tradespeople at work.</p>
+</div></section>
+
+<section id="demo"><div class="wrap">
+<h2>Watch it work a real job</h2>
+<p class="sub">A sample day inside Mac Business Core. Tap each step — this is the product, not a slide.</p>
+<div class="tabs">
+<button class="tab on" data-t="t1">1 · A call comes in</button>
+<button class="tab" data-t="t2">2 · The day, dispatched</button>
+<button class="tab" data-t="t3">3 · The estimate, accepted</button>
+</div>
+<div class="panel on" id="t1">
+<h3>7:42 PM — the phone rings after hours. Nobody is in the office.</h3>
+<div class="call ai"><small>Mac Business Core answers — in your company's voice</small><p>“Thanks for calling Alvarez Plumbing — this is Mac. How can I help tonight?”</p></div>
+<div class="call"><small>Customer · Mrs. Alvarez</small><p>“Hi, our water heater just quit — no hot water at all.”</p></div>
+<div class="call ai"><small>Mac Business Core</small><p>“I'm sorry to hear that. I can get a tech to you tomorrow between 9 and 11. Does that work?”</p></div>
+<div class="call"><small>Customer · Mrs. Alvarez</small><p>“Yes, please.”</p></div>
+<div class="call ai"><small>Mac Business Core</small><p>“Booked — tomorrow, 9:00 AM. I've texted you the confirmation and your tech's name.”</p></div>
+<div class="outcome">Job created · Confirmation text sent · No one in the office lifted a finger.</div>
+</div>
+<div class="panel" id="t2">
+<h3>Tomorrow, 8:00 AM — the whole day on one board.</h3>
+<table class="board">
+<tr><th>Time</th><th>Job</th><th>Tech</th><th>Status</th></tr>
+<tr><td>9:00 AM</td><td>Water heater replacement — Alvarez home</td><td>Marcus · Van 2</td><td><span class="pill go">En route</span></td></tr>
+<tr><td>10:30 AM</td><td>AC tune-up — Nguyen home</td><td>Priya · Van 1</td><td><span class="pill on">On site</span></td></tr>
+<tr><td>1:00 PM</td><td>Drain clearing — Okafor home</td><td>Marcus · Van 2</td><td><span class="pill next">Scheduled</span></td></tr>
+</table>
+<p style="margin-top:12px">Route optimized: 3 jobs, 41 miles, no backtracking. Every customer got an on-my-way text with their tech's name and arrival time — automatically.</p>
+</div>
+<div class="panel" id="t3">
+<h3>On site — the customer picks, signs, and pays.</h3>
+<div class="opts">
+<div class="opt"><b>Good</b><span class="price">$189</span><p>Replace the failed part. 1-year warranty.</p></div>
+<div class="opt"><b>Better</b><span class="price">$349</span><p>Replace the part, flush the tank, full safety check. 2-year warranty.</p></div>
+<div class="opt best"><b>Best</b><span class="tag">Customer picked</span><span class="price">$589</span><p>New high-efficiency unit, installed today. 5-year warranty.</p></div>
+</div>
+<p style="margin-top:12px">Accepted on the spot. Invoice sent, deposit paid by card on site — or financed, right there. The review request goes out when the job closes.</p>
+</div>
+<p class="fine">Sample demo — names, times and amounts are examples.</p>
+</div></section>
+
+<section id="features"><div class="wrap">
+<h2>Everything the day needs. Nothing it doesn't.</h2>
+<p class="sub">The capabilities a home-service company actually runs on — built in, not bolted on.</p>
+<div class="feats">
+<div class="feat"><h3>AI call answering</h3><p>Every call answered around the clock, in your company's voice — and booked straight onto the schedule.</p></div>
+<div class="feat"><h3>Good-better-best price book</h3><p>Flat-rate pricing your techs can quote on site, in three clear options the customer understands.</p></div>
+<div class="feat"><h3>GPS dispatch board</h3><p>See every tech, every job, and the shortest route between them — with route optimization built in.</p></div>
+<div class="feat"><h3>On-my-way texts</h3><p>Customers get a text with their tech's name and arrival time, automatically, before every visit.</p></div>
+<div class="feat"><h3>Online booking &amp; customer portal</h3><p>Customers book online and see their jobs, invoices and history — without calling the office.</p></div>
+<div class="feat"><h3>Invoicing &amp; on-site payment</h3><p>Invoice from the job, take the card on site, or offer customer financing when the job is big.</p></div>
+<div class="feat"><h3>Service agreements</h3><p>Recurring plans that keep customers coming back and the schedule full, month after month.</p></div>
+<div class="feat"><h3>Review management</h3><p>Ask for the review at the right moment, and answer every one from one place.</p></div>
+<div class="feat"><h3>Job costing</h3><p>Know what every job really made — after parts, labor and drive time.</p></div>
+<div class="feat"><h3>Marketing &amp; remarketing</h3><p>Bring quiet customers back with campaigns that run themselves.</p></div>
+<div class="feat"><h3>QuickBooks sync</h3><p>Invoices, payments and customers flow into QuickBooks — no retyping, no double entry.</p></div>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How a day runs</h2>
+<p class="sub">Four moves, start to finish. No paper, no chasing, no missed calls.</p>
+<div class="steps">
+<div class="step"><b>The phone rings</b><p>Mac Business Core answers, books the job, and texts the customer — day or night.</p></div>
+<div class="step"><b>The board fills</b><p>Drag jobs onto techs. The route sorts itself, and every customer gets an on-my-way text.</p></div>
+<div class="step"><b>The tech works</b><p>Good-better-best quote on site. The customer picks, signs, and the job is done.</p></div>
+<div class="step"><b>The money lands</b><p>Invoice, on-site payment or financing, review request — and QuickBooks updated.</p></div>
+</div>
+</div></section>
+
+<section class="wedge2"><div class="wrap">
+<h2>The deal, stated plainly</h2>
+<p class="big">No per-seat charges. No annual contract.</p>
+<p>Add your whole crew — every tech, every office seat — for one price. And stay because it works, not because a contract says so: leave any time. None of the big names lead with that. We do.</p>
+</div></section>
+
+<section id="who"><div class="wrap">
+<h2>Built for the trades</h2>
+<p class="sub">One system, whatever you fix, clean, cut or install.</p>
+<div class="chips"><span class="chip">Plumbing</span><span class="chip">HVAC</span><span class="chip">Cleaning</span><span class="chip">Lawn care</span><span class="chip">Appliance repair</span><span class="chip">Electrical</span><span class="chip">Pest control</span><span class="chip">General repair</span></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Straight answers</h2>
+<p class="sub">The questions a busy owner asks first.</p>
+<details><summary>Do I have to sit through a demo?</summary><p>No. Start the free trial and use the product. A demo is there if you want one — it is never required, and no sales call is needed to start.</p></details>
+<details><summary>What does the free trial include?</summary><p>The whole product — answering, dispatch, price book, invoicing and payments. Try it on real jobs, not a tour.</p></details>
+<details><summary>What does “no per-seat charges” mean?</summary><p>Add as many techs and office staff as you need. The price does not rise per person — your crew is your crew.</p></details>
+<details><summary>What does “no annual contract” mean?</summary><p>You pay as you go and can leave any time. No lock-in, no exit fee, no renewal you forgot about.</p></details>
+<details><summary>What happens to my data if I leave?</summary><p>It's yours. Export your customers, jobs and invoices any time — we don't hold your business hostage.</p></details>
+<details><summary>Does it work with QuickBooks?</summary><p>Yes. Invoices, payments and customers sync with QuickBooks, so the books stay straight without retyping.</p></details>
+</div></section>
+
+<section class="cta" id="start"><div class="wrap">
+<h2>Start free — your first job is waiting.</h2>
+<p>Free trial. No credit card. No demo. No sales call.</p>
+<a class="btn" href="#top" style="background:var(--green);color:#fff">Start free</a>
+</div></section>
+
+<footer><div class="wrap">
+<p><b style="color:#fff">Mac Business Core</b> — built for the trades.</p>
+<p style="margin-top:8px">The demo on this page is a sample, with example names, times and amounts. Photos are stock images of tradespeople at work. No plan prices appear on this page.</p>
+<p style="margin-top:8px">© 2026 Mac Business Core</p>
+</div></footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on')});
+document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');document.getElementById(b.dataset.t).classList.add('on');
+});});
+document.getElementById('trialForm').addEventListener('submit',function(e){e.preventDefault();
+var v=document.getElementById('trialEmail').value;
+if(v.indexOf('@')>-1){document.getElementById('trialNote').innerHTML='<span class="ok">You are in.</span> Check '+v+' for your free trial link — no card, no demo, no sales call.';}
+else{document.getElementById('trialNote').textContent='Enter a work email to start your free trial.';}
+});
+</script>
+</body>
+</html>
